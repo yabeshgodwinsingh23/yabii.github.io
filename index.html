@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090f1c">
+<meta name="description" content="YABII.IN creative portfolio — R. Yabesh Godwin Singh, Graphic Designer, Poster Designer and Editor.">
+<title>YABII.IN | R. Yabesh Godwin Singh — Creative Portfolio</title>
+<style>
+:root{--bg:#090f1c;--panel:#111d30;--panel2:#15243a;--ink:#f2f6fb;--muted:#a8b7c9;--accent:#6ee7d0;--blue:#8db8ff;--line:#263951}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:radial-gradient(ellipse at 78% 4%,#183b50 0,transparent 30%),radial-gradient(ellipse at 5% 48%,#17243d 0,transparent 28%),var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,90%);margin:auto}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:16px 0;background:#090f1cdd;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{font-weight:950;letter-spacing:.06em;font-size:1.15rem}.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:.87rem}.navlinks a:hover{color:var(--accent)}
+.hero{min-height:570px;padding:82px 0 72px;display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}
+.kicker{color:var(--accent);font-weight:850;letter-spacing:.2em;font-size:.7rem}.kicker:before{content:"";display:inline-block;width:27px;height:1px;background:var(--accent);vertical-align:middle;margin-right:10px}
+h1{font-size:clamp(2.6rem,6.5vw,5.2rem);line-height:1.02;letter-spacing:-.055em;margin:18px 0 13px}h1 span{background:linear-gradient(100deg,var(--accent),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{font-size:1.08rem;color:#d5e1ee;font-weight:650}.intro{max-width:650px;color:var(--muted);font-size:1.02rem;margin-top:20px}
+.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 20px;border-radius:9px;font-weight:750;background:var(--accent);color:#07151b;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.alt{background:transparent;border:1px solid #526b85;color:var(--ink)}
+.brand-panel{position:relative;overflow:hidden;border:1px solid #36516b;background:linear-gradient(145deg,#182e46,#0d1728 72%);border-radius:24px;padding:30px;min-height:315px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 26px 80px #0006}
+.brand-panel:before{content:"";position:absolute;width:250px;height:250px;border:1px solid #6ee7d033;border-radius:50%;right:-90px;top:-100px;box-shadow:0 0 0 28px #6ee7d00a,0 0 0 58px #6ee7d008}
+.brand-word{position:relative;z-index:1;font-size:clamp(3.2rem,7vw,5.5rem);font-weight:950;letter-spacing:-.075em;line-height:1;background:linear-gradient(110deg,#f4fbff 20%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand-domain{position:relative;z-index:1;color:var(--accent);font-size:.9rem;font-weight:850;letter-spacing:.28em;margin-top:12px}
+.brand-foot{position:relative;z-index:1;border-top:1px solid #ffffff20;padding-top:18px;color:#d8e5f2;font-weight:800;letter-spacing:.04em}
+.brand-foot small{display:block;color:var(--muted);font-size:.68rem;letter-spacing:.16em;margin-top:5px}
+section{padding:62px 0;border-top:1px solid var(--line)}.eyebrow{color:var(--accent);font-size:.69rem;letter-spacing:.2em;font-weight:850}.section-title{font-size:clamp(1.8rem,3vw,2.3rem);margin:5px 0 22px;letter-spacing:-.04em}
+.about{max-width:850px;color:#c4d1df;font-size:1.02rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(150deg,var(--panel),#0e192a);border:1px solid var(--line);padding:23px;border-radius:15px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-3px);border-color:#54748e}
+.card h3{margin:0 0 10px;font-size:1rem}.card p,.card li{color:var(--muted);font-size:.91rem}.card ul{padding-left:18px;margin:0}.card li{padding:2px 0}.index{display:inline-block;color:var(--accent);font-size:.67rem;letter-spacing:.15em;font-weight:850;margin-bottom:11px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}.chip{border:1px solid #38516b;color:#d5e3ef;background:#142338;border-radius:999px;padding:7px 13px;font-size:.85rem}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{min-height:205px;border:1px solid #344c66;border-radius:15px;padding:21px;background:linear-gradient(145deg,#172b42,#101a2a);display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative}.project:after{content:"";position:absolute;width:145px;height:145px;border:1px solid #6ee7d026;border-radius:50%;right:-55px;top:-50px;box-shadow:0 0 0 18px #6ee7d00a}.project .num{font-size:.68rem;color:var(--accent);letter-spacing:.16em;font-weight:850}.project h3{position:relative;z-index:1;font-size:1.1rem;margin:0}.project p{position:relative;z-index:1;color:var(--muted);font-size:.85rem;margin:5px 0 0}.sample{font-size:.7rem;color:#d5e3ef;border:1px solid #ffffff24;border-radius:30px;padding:5px 9px;width:max-content}
+.education{border-left:3px solid var(--accent);padding:4px 0 4px 18px;background:none;border-top:0;border-right:0;border-bottom:0;border-radius:0}.education p{color:var(--muted);margin:5px 0}
+.note{border:1px solid #34516b;border-radius:15px;padding:23px;color:#c5d4e2;background:linear-gradient(120deg,#14253a,#101a2a);font-size:1.02rem}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.contact-item{padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.contact-item small{display:block;color:var(--accent);font-size:.67rem;letter-spacing:.15em;font-weight:850;margin-bottom:5px}.contact-item strong{overflow-wrap:anywhere;font-size:.9rem}
+.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}.social{border:1px solid #405a75;padding:10px 15px;border-radius:9px;color:#dce8f3;font-weight:700;font-size:.88rem}.social:hover{border-color:var(--accent);color:var(--accent)}
+footer{padding:26px 0;color:var(--muted);font-size:.83rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:58px 0;gap:30px;min-height:auto}.brand-panel{min-height:245px}.grid,.project-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.75rem}.brand{font-size:1rem}}
+@media(max-width:420px){.navlinks{gap:8px;font-size:.68rem}.wrap{width:92%}.brand-panel{padding:23px}}
+</style>
+</head>
+<body><div class="wrap">
+<nav><a class="brand" href="#home">YABII<span>.IN</span></a><div class="navlinks"><a href="#about">About</a><a href="#work">Works</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<main id="home"><div class="hero"><div>
+<div class="kicker">CREATIVE PORTFOLIO · 2027</div>
+<h1>R. YABESH<br><span>GODWIN SINGH</span></h1>
+<div class="role">Graphic Designer <span>·</span> Poster Designer <span>·</span> Editor</div>
+<p class="intro">An aspiring creative professional focused on clear, attractive and purposeful digital visuals. Exploring graphic design, poster creation and video editing with a continuous-learning mindset.</p>
+<div class="actions"><a class="btn" href="#work">Explore My Works</a><a class="btn alt" href="mailto:yabiiygs23@gmail.com">Email Me</a></div>
+</div>
+<div class="brand-panel"><div><div class="brand-word">YABII</div><div class="brand-domain">.IN</div></div><div class="brand-foot">PROGRESS BEFORE PERFECTION.<small>LEARN · PRACTICE · GROW</small></div></div>
+</div></main>
+<section id="about"><div class="eyebrow">01 / INTRODUCTION</div><h2 class="section-title">About Me</h2>
+<p class="about">I am a creative and motivated aspiring Graphic Designer with skills in creating neat, attractive, and professional digital posters. I am familiar with Canva and Adobe Photoshop, and hold an English Typewriting Certificate. I am interested in website graphics, digital content creation, visual design and editing. As a beginner, I am eager to learn, practise, improve my creative skills, and contribute to a professional team in the IT and digital media field.</p></section>
+<section id="work"><div class="eyebrow">02 / SELECTED & SAMPLE WORK</div><h2 class="section-title">My Creative Works</h2>
+<p class="about">A growing collection of original work and concept projects. Sample concepts are clearly labelled; original designs can be added as they are ready.</p>
+<div class="project-grid">
+<div class="project"><span class="num">PROJECT 01</span><div><h3>Social Media Poster</h3><p>Sample concept · Promotional visual layout</p></div><span class="sample">SAMPLE CONCEPT</span></div>
+<div class="project"><span class="num">PROJECT 02</span><div><h3>Event Poster Design</h3><p>Sample concept · Event communication</p></div><span class="sample">SAMPLE CONCEPT</span></div>
+<div class="project"><span class="num">PROJECT 03</span><div><h3>Creative Photo Edit</h3><p>Sample concept · Digital editing exploration</p></div><span class="sample">SAMPLE CONCEPT</span></div>
+<div class="project"><span class="num">YOUR WORKSPACE</span><div><h3>Original Design 01</h3><p>Reserved for your own poster or design.</p></div><span class="sample">ADD ORIGINAL WORK</span></div>
+<div class="project"><span class="num">YOUR WORKSPACE</span><div><h3>Original Design 02</h3><p>Reserved for your own editing project.</p></div><span class="sample">ADD ORIGINAL WORK</span></div>
+<div class="project"><span class="num">YOUR WORKSPACE</span><div><h3>Original Design 03</h3><p>Reserved for another creative project.</p></div><span class="sample">ADD ORIGINAL WORK</span></div>
+</div></section>
+<section id="skills"><div class="eyebrow">03 / WHAT I DO</div><h2 class="section-title">Skills & Expertise</h2>
+<div class="grid">
+<div class="card"><span class="index">01 — DESIGN</span><h3>Design Skills</h3><ul><li>Basic Poster Designing</li><li>Creative Layout & Design</li><li>Basic Graphic Designing</li><li>Digital Poster Creation</li></ul></div>
+<div class="card"><span class="index">02 — SOFTWARE</span><h3>Tools & Technical</h3><ul><li>Canva</li><li>Adobe Photoshop</li><li>CapCut</li><li>Other Editing Tools</li><li>Basic Design & Editing</li></ul></div>
+<div class="card"><span class="index">03 — STRENGTHS</span><h3>Key Strengths</h3><ul><li>Creativity and Design Sense</li><li>Attention to Detail</li><li>Time Management</li><li>Quick Learning Ability</li><li>Responsibility & Dedication</li></ul></div>
+</div><div style="margin-top:24px"><div class="eyebrow" style="margin-bottom:12px">CORE SKILLS</div><div class="chips"><span class="chip">Poster Design</span><span class="chip">Graphic Design</span><span class="chip">Editing</span><span class="chip">Canva</span><span class="chip">Adobe Photoshop</span><span class="chip">CapCut</span><span class="chip">Digital Content</span><span class="chip">English Typing</span></div></div></section>
+<section id="education"><div class="eyebrow">04 / LEARNING</div><h2 class="section-title">Education & Certification</h2>
+<div class="grid">
+<div class="card education"><span class="index">EDUCATION</span><h3>B.Sc. Food Processing Technology and Management</h3><p>Hindusthan College of Arts and Science, Coimbatore</p><p><strong style="color:var(--accent)">Currently Pursuing</strong></p></div>
+<div class="card education"><span class="index">CERTIFICATION</span><h3>English Typewriting Certificate</h3><p>Certification</p></div>
+<div class="card education"><span class="index">CAREER GOAL</span><h3>Career Objective</h3><p>To build a career in graphic designing and digital media by creating professional visual content, website posters and creative designs while continuously developing technical and creative abilities.</p></div>
+</div></section>
+<section><div class="eyebrow">05 / APPROACH</div><h2 class="section-title">My Design Philosophy</h2><div class="note">Progress matters more than waiting for perfection. I believe in starting, learning through practice, and improving every design step by step. My goal is to create clear, engaging and purposeful visual content while continuously developing my skills.</div></section>
+<section id="contact"><div class="eyebrow">06 / CONNECT</div><h2 class="section-title">Let’s Connect</h2>
+<div class="contact-grid"><div class="contact-item"><small>EMAIL</small><strong><a href="mailto:yabiiygs23@gmail.com">yabiiygs23@gmail.com</a></strong></div><div class="contact-item"><small>LOCATION</small><strong>Thoothukudi, Tamil Nadu, India</strong></div><div class="contact-item"><small>ROLE</small><strong>Graphic Designer · Poster Designer · Editor</strong></div></div>
+<div class="socials"><a class="social" href="https://www.instagram.com/yabii.in" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a class="social" href="https://www.linkedin.com/in/yabesh-godwin-singh-7672b8459" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+</section><footer><span>© 2027 R. Yabesh Godwin Singh · YABII.IN</span><span>PROGRESS BEFORE PERFECTION.</span></footer>
+</div></body></html>
